@@ -151,6 +151,9 @@ material.
 
 ## Renders
 
-`renders/rear_panel_layout.png` - dimensioned 2D layout diagram used to
-verify the rear panel's hole positions and clearances before generating
-the jig STLs above - not a photo of a printed/fitted panel.
+`renders/rear_panel_layout.png` / `renders/front_panel_layout.png` -
+dimensioned 2D layout diagrams used to verify each panel's hole
+positions and clearances before generating the jig STLs above - not
+photos of a printed/fitted panel. The front panel's LEDs are numbered
+generically (LED1-LED8, not labeled to any signal) since this repo's
+`PIN_MAP.md` has no LED driver circuit to reference.
