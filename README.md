@@ -76,3 +76,13 @@ terminal displays `READY`, it's ready for commands.
   channels, chat, or `/quit`.
 - **Linefeeds** - if your terminal doesn't need linefeeds (e.g. a C64), `ATR0` for
   carriage-return-only mode, then `AT&W` to persist it.
+
+## Enclosure
+
+[`enclosure/`](enclosure/) - 3D-printable drill and router-template jigs
+for mounting this build in a Hammond 1455U2201BK case: VFD window, status
+LEDs, VFD mounting holes on the front panel; DB9, USB-C, power jack/switch,
+boot/reset, and an external antenna connector on the rear panel. See its
+own [README](enclosure/README.md) for the preliminary-hardware disclaimer,
+print settings, and full hole-position table - **not yet printed or fitted
+to real hardware**.
